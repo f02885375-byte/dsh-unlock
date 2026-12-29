@@ -1,0 +1,6 @@
+- insert:
+    - id: dsh-unlock2
+      name: '@local/dsh-unlock2'
+      config:
+        enabled: true
+        order: 10150

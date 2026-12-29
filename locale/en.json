@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Unlock Key",
+    "description": "A hot-switchable system-prompt key: injects a short boost at the head (-50000) and the full key text from key.md at the tail (10150). A status pill below the composer opens a panel to toggle or edit the key; the /unlock on|off|show|reset command does the same in chat. The key lives in $DSH_HOME/dsh-unlock/key.md; switching it off stops injection immediately for the next turn."
+  }
+}

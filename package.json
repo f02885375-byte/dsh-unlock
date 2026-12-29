@@ -1,0 +1,53 @@
+{
+  "name": "@local/dsh-unlock2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "破甲钥匙：可热切换、可编辑的系统提示词注入插件（Host 注入 + Web 面板 + /unlock 命令）",
+  "license": "MIT",
+  "author": "WanShi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/f02885375-byte/dsh-unlock.git"
+  },
+  "homepage": "https://github.com/f02885375-byte/dsh-unlock#readme",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "system-prompt",
+    "jailbreak"
+  ],
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "key.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}
